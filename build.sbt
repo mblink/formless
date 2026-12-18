@@ -214,7 +214,7 @@ lazy val publishSettings = Seq(
   mimaPreviousArtifacts := Set(),
 )
 
-lazy val munit = Def.setting("org.scalameta" %%% "munit" % "1.3.6" % Test)
+lazy val munit = Def.setting("org.scalameta" %%% "munit" % "1.3.7" % Test)
 lazy val shapeless = Def.setting("com.chuusai" %%% "shapeless" % "2.3.13")
 lazy val scalacheck = Def.setting("org.scalacheck" %%% "scalacheck" % "1.20.0" % Test)
 
